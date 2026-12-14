@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Coding with Bugs — stories, answers, and ideas for developers." />
+  <title>Coding with Bugs — Stories & Answers for Developers</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Coding with Bugs home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-name">Coding<span> with Bugs</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a class="nav-link is-active" href="#top">Home</a>
+        <a class="nav-link" href="#feed" data-goto-tab="questions">Questions</a>
+        <a class="nav-link" href="#tags">Tags</a>
+        <a class="nav-link" href="#writers">Writers</a>
+      </nav>
+
+      <div class="nav-actions">
+        <label class="nav-search" aria-label="Search Coding with Bugs">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+          </span>
+          <input type="search" id="navSearch" placeholder="Search articles, tags…" autocomplete="off" />
+        </label>
+        <a class="btn btn-ghost hide-sm" href="#feed" data-goto-tab="questions">Ask a question</a>
+        <a class="btn btn-primary hide-sm" href="#feed">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          Write
+        </a>
+        <button class="avatar-btn" type="button" aria-label="Your profile">SK</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg class="icon open-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-blob hero-blob-a" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-b" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <span class="hero-badge"><span class="dot" aria-hidden="true"></span> A home for curious developers</span>
+        <h1 class="hero-title" id="heroTitle">Where code meets <span class="grad">conversation.</span></h1>
+        <p class="hero-sub">Read sharp stories, ask hard questions, and share what you learn. One place for the ideas that make you a better developer.</p>
+
+        <form class="hero-search" id="heroSearchForm" role="search">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+          </span>
+          <input type="search" id="heroSearch" placeholder="Search questions, stories, and tags…" autocomplete="off" aria-label="Search Coding with Bugs" />
+          <button class="btn btn-primary" type="submit">
+            Search
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </button>
+        </form>
+
+        <div class="hero-chips" aria-label="Popular tags">
+          <span class="chips-label">Popular:</span>
+          <button class="chip" type="button" data-tag="javascript">JavaScript</button>
+          <button class="chip" type="button" data-tag="react">React</button>
+          <button class="chip" type="button" data-tag="python">Python</button>
+          <button class="chip" type="button" data-tag="css">CSS</button>
+          <button class="chip" type="button" data-tag="typescript">TypeScript</button>
+          <button class="chip" type="button" data-tag="ai">AI</button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><strong>1.2M</strong><span>developers</span></div>
+          <span class="stat-sep" aria-hidden="true"></span>
+          <div class="stat"><strong>86k</strong><span>questions answered</span></div>
+          <span class="stat-sep" aria-hidden="true"></span>
+          <div class="stat"><strong>24k</strong><span>stories published</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container layout">
+      <section class="feed" id="feed" aria-labelledby="feedTitle">
+        <div class="feed-head">
+          <div class="feed-tabs" role="tablist" aria-label="Feed">
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="for-you">For you</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="trending">Trending</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="latest">Latest</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="questions">Questions</button>
+          </div>
+          <span class="feed-count" id="feedCount" aria-live="polite"></span>
+        </div>
+
+        <h2 class="sr-only" id="feedTitle">Stories and questions</h2>
+        <div class="article-feed" id="articleFeed"></div>
+      </section>
+
+      <aside class="sidebar" aria-label="Highlights">
+        <section class="side-card" id="trending">
+          <div class="side-head">
+            <h3>Trending questions</h3>
+            <a href="#feed" data-goto-tab="questions">View all</a>
+          </div>
+          <ol class="trending-list" id="trendingList"></ol>
+        </section>
+
+        <section class="side-card" id="writers">
+          <div class="side-head">
+            <h3>Top writers</h3>
+            <a href="#feed">View all</a>
+          </div>
+          <ul class="writer-list" id="writersList"></ul>
+        </section>
+
+        <section class="side-card" id="tags">
+          <div class="side-head">
+            <h3>Explore tags</h3>
+          </div>
+          <div class="tag-cloud" id="tagCloud"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Coding with Bugs home">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span class="brand-name">Coding<span> with Bugs</span></span>
+        </a>
+        <p>Stories, answers, and ideas for developers who never stop learning.</p>
+      </div>
+      <nav class="footer-col" aria-label="Product">
+        <h4>Product</h4>
+        <a href="#feed">Stories</a>
+        <a href="#feed" data-goto-tab="questions">Questions</a>
+        <a href="#tags">Tags</a>
+        <a href="#writers">Writers</a>
+      </nav>
+      <nav class="footer-col" aria-label="Community">
+        <h4>Community</h4>
+        <a href="#top">Guidelines</a>
+        <a href="#top">Code of conduct</a>
+        <a href="#top">Moderation</a>
+        <a href="#top">Help center</a>
+      </nav>
+      <nav class="footer-col" aria-label="Resources">
+        <h4>Resources</h4>
+        <a href="#top">Write for us</a>
+        <a href="#top">Newsletter</a>
+        <a href="#top">API</a>
+        <a href="#top">Changelog</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Coding with Bugs. Built for people who love to build.</p>
+      <div class="footer-links">
+        <a href="#top">Privacy</a>
+        <a href="#top">Terms</a>
+        <a href="#top">Status</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
