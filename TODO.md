@@ -3,6 +3,7 @@
 > A Medium × Stack Overflow style community for developers.
 > **Current milestone:** Home page only, bluish-white theme.
 > **Repository:** https://github.com/sarveshkamdi7-collab/codingwithbugs
+> **Live demo:** https://codingwithbugs.vercel.app
 > **Last updated:** 2026-12-14
 
 ---
@@ -10,6 +11,7 @@
 ## 1. Project snapshot
 
 - **Stack today:** static HTML + CSS + vanilla JavaScript (no build step, no backend).
+- **Deployment:** Vercel production — https://codingwithbugs.vercel.app
 - **Entry point:** `index.html` (open directly in a browser or serve the folder).
 - **Theme:** bluish-white — soft blue background, white cards, blue primary, teal accents.
 - **All content is demo data** defined in `script.js`; nothing is persisted.
@@ -72,6 +74,12 @@
 - [x] Footer with product / community / resources columns and legal links.
 - [x] Verified JavaScript syntax (`node --check`) and rendered desktop + mobile
       screenshots in headless Chrome. No horizontal overflow at 390 px.
+- [x] Deployed the home page to Vercel: https://codingwithbugs.vercel.app
+- [x] GitHub presence: README with emoji-rich sections and badges, repository
+      description, social-preview banner in `docs/og-banner.png`, and desktop /
+      mobile preview screenshots in `docs/`.
+- [x] Open Graph and Twitter card metadata on the home page, using the hosted
+      `docs/og-banner.png` image.
 
 ---
 
@@ -81,7 +89,7 @@
 |---|----------|--------------------------|
 | 1 | Product emphasis | Reading-first (Medium) · Q&A-first (Stack Overflow) · balanced hybrid **(current)** |
 | 2 | Branding | **Decided:** Coding with Bugs (renamed from CodeTalks to avoid a name clash). Blue palette stays unless reviewed otherwise. |
-| 3 | Next milestone | Detail pages · real backend · auth · deploy **(pick one)** |
+| 3 | Next milestone | Detail pages · real backend · auth **(pick one)** — deploy is done |
 | 4 | Tech direction | Stay static for now · Next.js + TypeScript + Postgres/Supabase **(recommended for Phase 2)** |
 | 5 | Demo data | Good enough for the portfolio · replace with real seed content |
 | 6 | Dark mode | Not included (requested bluish white only) — add later or never? |
@@ -122,14 +130,15 @@
 - [ ] Loading, error, and toast states.
 - [ ] Component and end-to-end tests (Playwright recommended).
 - [ ] Lighthouse and axe accessibility audit; fix findings.
-- [ ] SEO: per-page metadata, Open Graph, sitemap, RSS feed.
+- [ ] SEO: per-page metadata, sitemap, and RSS feed (home-page Open Graph is done).
 - [ ] Analytics and error monitoring.
-- [ ] CI (lint, typecheck, test) and deploy (Vercel recommended).
+- [ ] CI (lint, typecheck, test) via GitHub Actions.
 
 ---
 
 ## 5. Known limitations (by design, for now)
 
+- Only the **home page** is deployed; detail routes do not exist yet.
 - Data lives in `script.js`; a refresh resets claps, bookmarks, and follows.
 - No routing, backend, database, or authentication.
 - Search only filters the six demo stories / six demo questions.

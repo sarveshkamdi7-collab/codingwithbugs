@@ -13,3 +13,6 @@ build/
 # Environment files
 .env
 .env.local
+
+# Vercel
+.vercel/
